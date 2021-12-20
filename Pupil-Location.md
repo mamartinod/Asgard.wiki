@@ -4,6 +4,6 @@ This means that the deformable mirror would be mis-conjugated (below the ground)
 
 In the early days of Asgard discussions, the deformable mirrors were only to be used for fast tip/tilt and static correction, as well as perhaps high order correction on the ATs. A mis-conjugated DM would be OK for this, but not for anything more ambitious. 
 
-Assuming therefore that the DM has to be correctly conjugated, we can consider optical designs that would enable this within the 1500mm width of the AMBER table. A relevant design is given below for a 14mm Asgard beam size and 125mm Asgard beam height, assuming a 4mm pupil size on a BM deformable mirror. Note that this arrangement does not work for beam sizes more than 6mm without an additional fold mirror. Create this image with different settings using [this script](https://github.com/mikeireland/Asgard/blob/main/scripts/draw_bc.py).
+Assuming therefore that the DM has to be correctly conjugated, we can consider optical designs that would enable this within the 1500mm width of the AMBER table. A relevant design is given below for a 14mm Asgard beam size and 125mm Asgard beam height, assuming a 4mm pupil size on a BM deformable mirror. Note that this arrangement does not work for beam sizes more than 6mm without an additional fold mirror. Create this image with different settings using [this script](https://github.com/mamartinod/Asgard/blob/main/scripts/draw_bc.py).
 
-[[https://github.com/mikeireland/Asgard/blob/main/images/bc.png|Image of beam compressor.]]
+[[https://github.com/mamartinod/Asgard/blob/main/images/bc.png|Image of beam compressor.]]
