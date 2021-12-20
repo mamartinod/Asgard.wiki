@@ -1,0 +1,3 @@
+The input beam size in the VLTI is 18mm, with a 200mm beam height (VLT-ICD-ESO-15000-4824). However, this beam size can be reduced so long as Fresnel diffraction does not become a significant issue. The script [fresnel_coupling_loss](https://github.com/mikeireland/Asgard/blob/main/scripts/fresnel_coupling_loss.py) computes this, by default for the longest wavelength of VIKiNG of 4 microns. The result is shown below for a 10mm pupil - there is no problem for pupil sizes as small as 10mm, where Fresnel diffraction can still be neglected at the ~4m path lengths within the Asgard table.
+
+![Plot showing that a 10mm pupil has little loss.](https://github.com/mikeireland/Asgard/blob/main/images/fresnel_loss.png)
