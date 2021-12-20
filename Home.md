@@ -3,8 +3,6 @@ Welcome to the Asgard wiki! This is, at least, a place to put description and co
 Key Topics have their own pages:
 * [Beam Size](https://github.com/mamartinod/Asgard/wiki/Beam-Size)
 * [Pupil Location](https://github.com/mamartinod/Asgard/wiki/Pupil-Location)
-* [Dispersion Compensation](https://github.com/mamartinod/Asgard/wiki/Dispersion-Compensation)
-* [Pupil and Image Alignment](https://github.com/mamartinod/Asgard/wiki/Alignment)
 
 ## Requirements
 
