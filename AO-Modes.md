@@ -3,3 +3,5 @@ There are several ways to parameterise the number of corrected or correctable mo
 * The number of modes for the wavefront sensor. For Naomi, this is 12 sub-apertures x 2 tip/tilt modes minus 5 non-physical (non-zero curl) modes = 19 modes.
 * The number of practically controllable modes - this is 14 modes for Naomi, including all 4th order modes.
 * The angular control radius. For an angular control radius of N times lambda/D, a total of pi x N^2 modes must be corrected. This has relatively little meaning for Naomi (only 2.1 lambda/D), but becomes more important for higher order systems. For example, correcting 3.7 lambda/D requires 44 modes.
+
+In order to provide the same correction at J band that Naomi provides in K band, we need a minimum of 44 corrected modes (scaling number of modes by wavelength^2). Allowing for a 0.5 lambda/D alignment tolerance, this means that any image-plane mask in Baldr has to let through at least 4.2 lambda/D. In turn for an f/20 cold stop, a Zernike wavefront sensor would have to have a pupil diameter on the detector of 277 microns or 11.5 pixels.
