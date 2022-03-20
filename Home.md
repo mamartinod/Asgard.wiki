@@ -4,6 +4,7 @@ Key Topics have their own pages:
 * [Beam Size](https://github.com/mamartinod/Asgard/wiki/Beam-Size)
 * [Pupil Location](https://github.com/mamartinod/Asgard/wiki/Pupil-Location)
 * [Number of Corrected Modes](https://github.com/mamartinod/Asgard/wiki/AO-Modes)
+* [Thermal Background in Heimdallr/Baldr](https://github.com/mamartinod/Asgard/wiki/Thermal-Background)
 
 ## Requirements
 
