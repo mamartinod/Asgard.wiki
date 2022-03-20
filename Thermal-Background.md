@@ -1,0 +1,5 @@
+The original (LE22 proposal stage) calculation for Heimdallr background actually came as part of a study for an identical system at CHARA, where background was seen to be critical. The K1 (notionally 1.95-2.15 microns) and K2 (notionally 2.15-2.35 microns) sides of the detector were:
+* K1: Sees in double-pass K2 with 3% emissivity from the H/K dichroic, 2% emissivity from a flat mirrors and 1% from the backside dichroic reflection. Plus 2% emissivity from the curved mirror itself. This totals 14%. Within the K1 bandpass, the holes make up 25% of the cold stop (allowing some oversizing), resulting in 25*0.95 + 75*0.14=34% emissivity in K1. 
+* K2: Similar, but 34% emissivity in K2 and 14% emissivity in K1.
+
+Based on k_arrangement.py, this gives 240 e/pix/s for the K1 side of the detector and 438 e/pix/s for the K2 side of the detector. This dominates (slightly) over the CRed-One specification of 105 e/pix/s. Based on the readout noise specification of 0.5 e-/s, the detector should become backgtround limited at ~1000Hz and very much in the background limited regime (i.e. no point going slower) at 500Hz.
