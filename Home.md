@@ -5,6 +5,7 @@ Key Topics have their own pages:
 * [Pupil Location](https://github.com/mamartinod/Asgard/wiki/Pupil-Location)
 * [Number of Corrected Modes](https://github.com/mamartinod/Asgard/wiki/AO-Modes)
 * [Thermal Background in Heimdallr/Baldr](https://github.com/mamartinod/Asgard/wiki/Thermal-Background)
+* [Lateral Dispersion](https://github.com/mamartinod/Asgard/wiki/Lateral-Dispersion)
 
 ## Requirements
 
