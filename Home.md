@@ -1,6 +1,6 @@
 Welcome to the Asgard wiki! Have access here to comments about the calculations and redirection to the key elements of the documentation.
 
-[The functional schematic of ASGARD](https://drive.google.com/file/d/1E5bRv85rDc-PTwDdCgmIf-NrzGqeVLh3/view?usp=sharing)  
+[The optical flowchart of ASGARD](https://drive.google.com/file/d/1E5bRv85rDc-PTwDdCgmIf-NrzGqeVLh3/view?usp=sharing)  
 [The specifications of ASGARD](https://docs.google.com/document/d/1SOvUwM9m0uw4JTiZPOjca-eH-voC1sAuCw6k7Fw3zoU/edit?usp=sharing)
 
 Key Topics have their own pages:
