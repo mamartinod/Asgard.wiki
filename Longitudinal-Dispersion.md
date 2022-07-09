@@ -18,10 +18,12 @@ The final and third question becomes: *Is a single-glass LDC good enough?* The g
 
 ## BIFROST
 
-We can use the same code used for Heimdallr for an R~50 mode of BIFROST in J (see below). It is clear that an LDC is required in this case. 2.01mm of glass is needed in J per 100m of air. 
+We can use the same code used for Heimdallr for an R~50 mode of BIFROST in J (see below). It is clear that an LDC is required in this case. 2.01mm of ZnSe glass is needed in J per 100m of air. 
 
 ![BIFROST_J_phase](https://user-images.githubusercontent.com/6889349/178108932-4d6e0af9-f9e5-456b-b587-969a80e3eb74.png)
 
-Correcting Y (which is difficult due to low throughput etc) through to H also works just fine at R~50 with 1.97mm of glass per 100m of air.
+Correcting Y (which is difficult due to low throughput etc) through to H also works just fine at R~50 with 1.97mm of ZnSe glass per 100m of air.
+
 ![BIFROST_all_phase](https://user-images.githubusercontent.com/6889349/178109248-fdb4bc66-b97a-4a76-a284-ccd98ee1233c.png)
 
+Note that the -D octave-spanning coating from Thorlabs has only 1% reflectivity per surface, for 4% overall loss, which isn't too bad.
