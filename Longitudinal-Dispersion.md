@@ -6,7 +6,9 @@ To first order, longitudinal dispersion manifests by having a phase and group de
 
 The first question is: *Does Hi-5 need a dispersion corrector to account for the group to phase delay offset?* We assume a nulling bandpass of 3.4 to 4.0 microns, and a worst-case phase offset of pi. By correcting for this using delay at 3.7 microns, there will be a 0.25 radian offset at the bandpass edges, which is equivalent to 150nm. This is a factor of 2 worse than the the requirements set out for just the RMS offset in Martinache and Ireland (2018), meaning Naievely that only half the bandpass is useable for 100% of the time, with the full bandpass useable for 50% of the time. This implies that a longitudinal dispersion corrector is useful, but not completely essential and should not be used unless it has a throughput of more than ~80%. Note that the null depth would still be 0.016 (i.e. theta^2/4), which is enough to make just about all Hi-5 observations background-limited. 
 
-We can be more quantitative by discussing the idea of kernel-null bias, or more importantly, the uncertainty in kernel-null bias (which is, equivalently, the uncertainty in Bracewell chopped null bias). Let us assume that the fringe tracking RMS is known to within 10%. Following Ireland (2013), the kernel-null due to the phase error is the sum of the average of terms of two kinds:
+We can be more quantitative by discussing the idea of kernel-null bias, or more importantly, the uncertainty in kernel-null bias (which is, equivalently, the uncertainty in Bracewell chopped null bias). Let us assume that the fringe 
+![BIFROST_J_phase](https://user-images.githubusercontent.com/6889349/178108932-4d6e0af9-f9e5-456b-b587-969a80e3eb74.png)
+tracking RMS is known to within 10%. Following Ireland (2013), the kernel-null due to the phase error is the sum of the average of terms of two kinds:
 
 sys_1^2 * sys_2, and phase_rms^2 * sys_2
 
@@ -15,3 +17,6 @@ This means that the dominant systematic contrast limit is 0.1 * phase_rms^2 * sy
 A second question is: *Does Hi-5 need a dispersion corrector to account for the phase curvature over the bandpass*? To answer this, we need to assume a 100m pathlength difference.
 
 The final and third question becomes: *Is a single-glass LDC good enough?* The glass has to simultaneously correct for phase curvature and the group to phase delay offset. It can do this by moving into position to correct for curvature, then making a small offset to correct for the group to phase delay offset. 
+
+## BIFROST
+
