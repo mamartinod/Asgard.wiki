@@ -18,12 +18,13 @@ The final and third question becomes: *Is a single-glass LDC good enough?* The g
 
 ## BIFROST
 
-We can use the same code used for Heimdallr for an R~50 mode of BIFROST in J (see below). It is clear that an LDC is required in this case. 2.01mm of ZnSe glass is needed in J per 100m of air. 
+We can use the same code used for Heimdallr for an R~50 mode of BIFROST in J (see below, from ). It is clear that an LDC is required in this case. 2.01mm of ZnSe glass is needed in J per 100m of air. 
 
 ![BIFROST_J_phase](https://user-images.githubusercontent.com/6889349/178108932-4d6e0af9-f9e5-456b-b587-969a80e3eb74.png)
 
-Correcting Y (which is difficult due to low throughput etc) through to H also works just fine at R~50 with 1.97mm of ZnSe glass per 100m of air.
+Correcting Y (which is difficult due to low throughput etc) through to H also works just fine at R~50 with 1.97mm of ZnSe glass path difference per 100m of air.
 
 ![BIFROST_all_phase](https://user-images.githubusercontent.com/6889349/178109248-fdb4bc66-b97a-4a76-a284-ccd98ee1233c.png)
 
-Note that the -D octave-spanning coating from Thorlabs has only 1% reflectivity per surface, for 4% overall loss, which isn't too bad.
+Note that the -D octave-spanning coating from Thorlabs has only 1% reflectivity per surface, for 4% overall loss, which isn't too bad. Potentially ZnSe could work for YJHK, but the AR coating is a problem (easier if Y is removed!). This is different than the original Heimdallr calculations, which were at R~10 and not R~50. N-SF11 could also work for YJH, but not K as well (needs a total glass thickness of ~15mm, which loses ~20% at the long end of K just from internal transmission). 
+
