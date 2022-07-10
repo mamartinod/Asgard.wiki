@@ -12,9 +12,13 @@ sys_1^2 * sys_2, and phase_rms^2 * sys_2
 
 This means that the dominant systematic contrast limit is 0.1 * phase_rms^2 * sys_2. If we have a design requirement of 2e-6 for systematic kernel error, and an assumption that we can get 40nm phase_rms from Heimdallr tracking (half Gravity due to half latency), then the systematic phase error requirement becomes 0.005 radians, which is 3nm or 0.3 degrees. Although this requirement could be expressed as an RMS over all baselines, it is still a factor of 50 smaller than the no-LDC number above.
 
-A second question is: *Does Hi-5 need a dispersion corrector to account for the phase curvature over the bandpass*? To answer this, we need to assume a 100m pathlength difference.
+A second question is: *Does Hi-5 need a dispersion corrector to account for the phase curvature over the bandpass*? To answer this, we will to assume a 50m pathlength difference (half of the maximum). As can be seen below, deep nulls will only be possible in sub-bandpasses for normal air path differences.
 
-The final and third question becomes: *Is a single-glass LDC good enough?* The glass has to simultaneously correct for phase curvature and the group to phase delay offset. It can do this by moving into position to correct for curvature, then making a small offset to correct for the group to phase delay offset. 
+![Hi5-50m-mgf2](https://user-images.githubusercontent.com/6889349/178135326-1cd74686-2fcc-48ec-b2f0-63517a764854.png)
+
+![Hi5-50m-mgf2-restricted](https://user-images.githubusercontent.com/6889349/178135800-8fff1cd4-8c2f-4e79-8fd3-3918fe17c50d.png)
+
+The final and third question becomes: *Is a single-glass LDC good enough?* Not only does the glass need to remove phase curvature, but the glass has to simultaneously correct for phase curvature and the group to phase delay offset. It can do this by moving into position to correct for curvature, then making a small offset to correct for the group to phase delay offset. Based on the plot above, this is clearly not possible for the full 3.4 to 4 micron bandpass.
 
 ## BIFROST
 
