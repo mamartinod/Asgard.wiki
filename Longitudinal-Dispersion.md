@@ -32,3 +32,13 @@ Correcting Y (which is difficult due to low throughput etc) through to H also wo
 
 Note that the -D octave-spanning coating from Thorlabs has only 1% reflectivity per surface, for 4% overall loss, which isn't too bad. Potentially ZnSe could work for YJHK, but the AR coating is a problem (easier if Y is removed!). This is different than the original Heimdallr calculations, which were at R=10 and not R=50. N-SF11 could also work for YJH, but not K as well (needs a total glass thickness of ~15mm, which loses ~20% at the long end of K just from internal transmission). 
 
+## Heimdallr
+
+If Heimdallr operates without an LDC, then the calculations done at the time of the Australian LIEF proposal apply. They've been updated, and at 100m of air path difference, the visibility is 0.837. Phase differences with and without an LDC, after optimising the delay to maximise average visibility, are:
+
+
+![K_only](https://user-images.githubusercontent.com/6889349/185727111-88a0b9ac-3477-4d41-84c5-6159dc33030f.jpg)
+
+
+
+
